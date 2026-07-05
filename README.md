@@ -24,14 +24,12 @@ Whether for artistic expression, technical previews, or gameplay effects, the Wi
   <img src="Docs/cube_00.png" width="200"/>
   <img src="Docs/cube_01.png" width="200"/>
   <img src="Docs/cube_02.png" width="200"/>
-  <img src="Docs/cube_03.png" width="200"/>
   <img src="Docs/cube_04.png" width="200"/>
 </p>
 
 <p align="center">
   <img src="Docs/chair_00.png" width="200"/>
   <img src="Docs/chair_01.png" width="200"/>
-  <img src="Docs/chair_02.png" width="200"/>
   <img src="Docs/chair_03.png" width="200"/>
   <img src="Docs/chair_04.png" width="200"/>
 </p>
